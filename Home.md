@@ -1,4 +1,4 @@
-# Welcome to team Compile or Cry's CMPUT 301 project wiki! 📝 
+# Welcome to Compile or Cry's project wiki! 📝 
 
 [[Meetings]]
 
