@@ -21,4 +21,6 @@ Who's doing what:
 * CRC Cards: Jasmine, Balpreet
 * Requirements: Everyone - Do the stories you created
 
+Expect Status Update on Monday from UI and CRC
+
 Next Wednesday: Define milestones
