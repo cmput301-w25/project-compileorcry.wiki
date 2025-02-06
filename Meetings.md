@@ -15,3 +15,10 @@ Attendees 👥: Matthew Naruzny, Balpreet Juneja, Raghav Sharma, Jasmine Mah, Al
 
 * Meeting with TA
 * TODOs: CRC cards, update project board, UI mockups (Figma), risk level (story points/priority strategy) & milestones
+
+Who's doing what:
+* UI Mockups: Alastair, Raghav
+* CRC Cards: Jasmine, Balpreet
+* Requirements: Everyone - Do the stories you created
+
+Next Wednesday: Define milestones
