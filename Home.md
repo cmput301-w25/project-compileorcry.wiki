@@ -10,7 +10,7 @@ We are building a social media platform focused on sharing emotional experiences
 | Balpreet Juneja | bjuneja |
 | Noah Carter | noahjohn |
 | Raghav Sharma | raghav4 |
-| Alastair Cottier | cotter |
+| Alastair Cottier | cottier |
 
 # Meeting Minutes 💬
 - [[Meetings]] 
