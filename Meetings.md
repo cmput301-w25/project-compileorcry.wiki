@@ -43,3 +43,15 @@ Tasks that were meant to be done for today which weren't to be done:
 * Balpreet - you need to add acceptance criteria to your tasks. many of them are missing this.
 * Jasmine - US 05.02 -> Leave note linking tasks to Story
 
+
+Meeting with the TA (Nandan):
+Asked Nandan feedback - he was happy with UI
+
+Onboarding flow:
+- Different types of users (admin, or user)
+- for onboarding flow: username and profile picture.
+
+We need stories here and not features - For the halfway checkpoint, add the stories. For the end checkpoint, it doesn't matter if we have features or stories. 
+
+- We need arrows (app flow diagram)
+- no external links in the wiki.
