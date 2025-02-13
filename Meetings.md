@@ -45,13 +45,15 @@ Tasks that were meant to be done for today which weren't to be done:
 
 
 Meeting with the TA (Nandan):
-Asked Nandan feedback - he was happy with UI
+Asked Nandan feedback - he was happy with UI, and CRC cards
 
-Onboarding flow:
+Data to collect from a user in the onboarding flow: 
 - Different types of users (admin, or user)
 - for onboarding flow: username and profile picture.
 
-We need stories here and not features - For the halfway checkpoint, add the stories. For the end checkpoint, it doesn't matter if we have features or stories. 
 
-- We need arrows (app flow diagram)
-- no external links in the wiki.
+Action Items:
+1. Updates required to the halway milestone.
+   - For the halfway checkpoint, add the stories and the not the features
+2. We need arrows describing the navigations of the screens
+3. No external links in the wiki - The UI mockups (with navigation arrows) need to be a screenshot.
