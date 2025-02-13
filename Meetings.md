@@ -24,3 +24,22 @@ Who's doing what:
 Expect Status Update on Monday from UI and CRC
 
 Next Wednesday: Define milestones
+
+## 02/12/2025 📅
+Time 🕙: 5-6:15pm \
+Attendees 👥: Matthew Naruzny, Balpreet Juneja, Raghav Sharma, Jasmine Mah, Alastair Cottier, Noah Carter \
+Met Online over Discord
+
+What we did:
+* Reviewed User Stories and Tasks to verify assigned story point values and risk
+* Created and defined the Halfway Milestone for part 3
+
+Todo:
+* Start working on tickets for Part 3!
+* Jasmine and Raghav to meet with TA to review and discuss Milestone contents
+
+Tasks that were meant to be done for today which weren't to be done:
+* Raghav - you need break your story into tasks.... one giant story without any tasks is a no go
+* Balpreet - you need to add acceptance criteria to your tasks. many of them are missing this.
+* Jasmine - US 05.02 -> Leave note linking tasks to Story
+
