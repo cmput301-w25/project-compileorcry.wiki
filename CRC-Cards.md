@@ -1,11 +1,4 @@
 # Main User Activities and Feeds:
-## MoodFollowingActivity
-Responsibilities | Collaborators
--- | --
-Display list of moods followed | MoodController
-Recieves user input for filtering moods | UserController
-Allow users to click on a mood in the list to view more of its details (location, reason, etc) | MoodActivity
-Ability to refresh feed and update list with recent moods followed|  
 
 ## UserFollowingActivity
 Responsibilities | Collaborators
@@ -20,17 +13,16 @@ Responsibilities | Collaborators
 -- | --
 Display map of visible moods within certain distance on a map using user's current location | MoodController
 Allow users to click on a mood on the map (visible by emotional state and username) to view more of its details (location, reason, etc) by launching moodActivity | MoodActivity
-Ability to refresh feed and update map with new moods from any of the activities | UserController
+Ability to refresh feed and update map with new moods from the filtered feed | UserController
 Receives user input for filtering moods shown, i.e. show moods from personal mood history, filtered mood following list, or nearby users |  
 
 ## NavigationBar
 Responsibilities | Collaborators
 -- | --
-Allow navigation throughout the app and be present for all activities | MoodFollowingActivity
+Allow navigation throughout the app and be present for all activities | UserActivity
 Launch activity to show recent moods posted by followed users | UserFollowingActivity
-Launch activity to show followed moods | GeolocationActivity
 Launch activity to show filterable mood map | MoodEditActivity
-Launch activity to show user's profile | UserActivity
+Launch activity to show user's profile | GeolocationActivity
 Launch activity to create a new mood |  
 __________________________________
 # Mood
@@ -48,7 +40,7 @@ Keep social situation |  
 Responsibilities | Collaborators
 -- | --
 Display a mood and its details | Mood
-Allow users to send a follow request to this mood | MoodController
+  | MoodController
 
 ## MoodEditActivity
 Responsibilities | Collaborators
@@ -70,7 +62,6 @@ Allow user to view moods of a specific user (mood history of other users or thei
 Get more details of a mood selected by a user | MoodActivity
 Allow user to view nearby moods | GeolocationActivity
 Get moods from followed users | UserFollowingActivity
-Get all followed moods | MoodFollowingActivity
 
 ## MoodDB
 Responsibilities | Collaborators
