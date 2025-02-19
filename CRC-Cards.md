@@ -39,8 +39,10 @@ Keep social situation |  
 ## MoodActivity
 Responsibilities | Collaborators
 -- | --
-Display a mood and its details | Mood
-  | MoodController
+Display a mood's full details | Mood
+Launch the User activity of the original poster if clicked | MoodController
+- | UserActivity
+- | UserController
 
 ## MoodEditActivity
 Responsibilities | Collaborators
@@ -98,7 +100,6 @@ Show mood history of user | MoodController
 Allow users to send a follow request | UserEditActivity
 
 ## UserEditActivity
-<head></head><div style="caret-color: rgb(0, 0, 0); color: rgb(0, 0, 0); font-style: normal; font-variant-caps: normal; font-weight: 400; letter-spacing: normal; orphans: auto; text-align: start; text-indent: 0px; text-transform: none; white-space: normal; widows: auto; word-spacing: 0px; -webkit-text-stroke-width: 0px; text-decoration: none; direction: ltr;"><div style="direction: ltr; margin-top: 0in; margin-left: 0in; width: 4.6562in;"><div style="direction: ltr; margin-top: 0in; margin-left: 0in; width: 4.6562in;"><div style="direction: ltr;">
 Responsibilities | Collaborators
 -- | --
 Display current user info | UserDB
