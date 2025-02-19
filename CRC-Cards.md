@@ -41,8 +41,8 @@ Responsibilities | Collaborators
 -- | --
 Display a mood's full details | Mood
 Launch the User activity of the original poster if clicked | MoodController
-- | UserActivity
-- | UserController
+_ | UserActivity
+_ | UserController
 
 ## MoodEditActivity
 Responsibilities | Collaborators
