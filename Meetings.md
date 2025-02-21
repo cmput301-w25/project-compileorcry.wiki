@@ -57,3 +57,15 @@ Action Items:
    - For the halfway checkpoint, add the stories and the not the features
 2. We need arrows describing the navigations of the screens
 3. No external links in the wiki - The UI mockups (with navigation arrows) need to be a screenshot.
+
+
+## 02/29/2025 📅
+Time 🕙: 10pm \
+Attendees 👥: Matthew Naruzny, Balpreet Juneja, Raghav Sharma, Jasmine Mah, Alastair Cottier, Noah Carter \
+Met Online over Discord
+
+What did we do:
+1. Progress updates:
+* Lack of understanding of what's been implemented in the backend.
+2. Clarifying what has been implemented on the backend
+3. Discuss ways to avoid people stepping on each other's toes -> Only work on stuff that's assigned to you on the project board. If your name isn't on it, don't touch it.
