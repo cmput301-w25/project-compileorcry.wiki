@@ -59,7 +59,7 @@ Action Items:
 3. No external links in the wiki - The UI mockups (with navigation arrows) need to be a screenshot.
 
 
-## 02/29/2025 📅
+## 02/19/2025 📅
 Time 🕙: 10pm \
 Attendees 👥: Matthew Naruzny, Balpreet Juneja, Raghav Sharma, Jasmine Mah, Alastair Cottier, Noah Carter \
 Met Online over Discord
@@ -69,3 +69,15 @@ What did we do:
 * Lack of understanding of what's been implemented in the backend.
 2. Clarifying what has been implemented on the backend
 3. Discuss ways to avoid people stepping on each other's toes -> Only work on stuff that's assigned to you on the project board. If your name isn't on it, don't touch it.
+
+## 02/26/2025 📅
+Time 🕙: 7pm \
+Attendees 👥: Matthew Naruzny, Balpreet Juneja, Raghav Sharma, Jasmine Mah, Alastair Cottier \
+
+Meeting Notes:
+1. Quick catch up on what everyone is working on.
+2. Review Project Part 2 and requirements for Part 3
+* Actual Codebase and Javadocs
+* Automated UI Testing - Cover all fragments and functionality
+* UML Diagrams
+* Update UI mockups if needed.
