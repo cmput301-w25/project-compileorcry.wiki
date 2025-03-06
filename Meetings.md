@@ -88,4 +88,9 @@ Attendees 👥: Matthew Naruzny, Balpreet Juneja, Raghav Sharma, Alastair Cottie
 
 Meeting Notes:
 * Quick catch-up on task progress and status.
-* 
+
+Todo:
+* Discussed Required Testing: UI tests and Unit tests.
+* JavaDocs: Comments and generated HTML attached to repo
+* UML: Has to get done
+* 40% of features completed
