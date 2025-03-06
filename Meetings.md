@@ -81,3 +81,11 @@ Meeting Notes:
 * Automated UI Testing - Cover all fragments and functionality
 * UML Diagrams
 * Update UI mockups if needed.
+
+## 03/05/2025 📅
+Time 🕙: 6pm \
+Attendees 👥: Matthew Naruzny, Balpreet Juneja, Raghav Sharma, Alastair Cottier, Noah Carter \
+
+Meeting Notes:
+* Quick catch-up on task progress and status.
+* 
