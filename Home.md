@@ -23,6 +23,6 @@ We are building a social media platform focused on sharing emotional experiences
 - [[CRC Cards]]
 - [UI Storyboard](https://www.figma.com/files/team/1469504694376591721/project/335646153/Team-project?fuid=1468683423933120681)
 ## Part 3
-- [UML Diagram]()
+- [[UML Diagram]]
 
 
