@@ -94,3 +94,13 @@ Todo:
 * JavaDocs: Comments and generated HTML attached to repo
 * UML: Has to get done
 * 40% of features completed
+
+## 03/12/2025 📅
+Time 🕙: 5pm \
+Attendees 👥: Matthew Naruzny, Balpreet Juneja, Raghav Sharma, Alastair Cottier, Noah Carter \
+
+Meeting Notes:
+* Demo of project part 3 feedback from Nandan: NONE 
+
+Todo:
+* Add new user stories to GitHub, have a meeting again on Saturday once they are on there and distribute work
