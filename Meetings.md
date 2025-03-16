@@ -104,3 +104,16 @@ Meeting Notes:
 
 Todo:
 * Add new user stories to GitHub, have a meeting again on Saturday once they are on there and distribute work
+
+## 03/15/2025 📅
+Time 🕙: 8pm \
+Attendees 👥: Matthew Naruzny, Balpreet Juneja, Raghav Sharma, Alastair Cottier, Noah Carter \
+* On Discord *
+
+Notes:
+* Cover todos
+* Review feature/story changes and updated story points when needed
+
+Todo:
+* Make sure all features which were questionable are fixed before we start new features
+* Finish and fix all previously added UI tests
