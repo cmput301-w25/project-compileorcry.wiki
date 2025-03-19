@@ -117,3 +117,12 @@ Notes:
 Todo:
 * Make sure all features which were questionable are fixed before we start new features
 * Finish and fix all previously added UI tests
+
+## 03/19/2025 📅
+Time 🕙: 8pm \
+Attendees 👥: Matthew Naruzny, Balpreet Juneja, Raghav Sharma, Alastair Cottier, Noah Carter \
+
+Notes:
+* Talked about what everyone is working on and what’s blocking
+
+
