@@ -26,5 +26,5 @@ We are building a social media platform focused on sharing emotional experiences
 - [[UML Diagram]]
 ## Part 4
 - [[Updated UML Diagram]]
-
+- [Moody Sprint Plans](https://github.com/cmput301-w25/project-compileorcry/blob/b84ee2fb886f53a01d6f98ea871c1c549186b027/Moody%20-%20Retrospective%20Sprint%20Plan.pdf)
 
