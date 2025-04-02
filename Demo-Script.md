@@ -1,3 +1,6 @@
+new user: @frankocean, name: Frankie
+Established user: @DaGoat, name: Henry Tang
+
 PREREQS:
 
 Devices: Noah's phone, Alastairs laptop
