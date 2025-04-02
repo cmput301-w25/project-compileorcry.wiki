@@ -27,4 +27,4 @@ New user: **RAGHAV** Show logging back in, go to the feed and see new posts in f
 
 New user: **MATTHEW AND NOAH** Go to profile, see new follower, Change name, show QR code logout
 
-Conclusion: Moody stands out among social media platforms in its focus on mental health: It encourages sharing emotions rather than offensive content and instead promotes conversation. Download it on the google play store today and feel the connection!
+Conclusion: Moody stands out among social media platforms in its focus on mental health: It encourages sharing emotions rather than offensive content and instead promotes conversation.
